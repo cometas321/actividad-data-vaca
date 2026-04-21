@@ -1,0 +1,12 @@
+name: pipeline
+title: pipeline
+username: cometa123
+account: cometa123
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17184871
+bundleId: 11882154
+url: https://cometa123.shinyapps.io/pipeline/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
